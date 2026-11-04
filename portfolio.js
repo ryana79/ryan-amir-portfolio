@@ -695,12 +695,12 @@ function initAgent() {
 
 FACTS:
 - Ryan Amir, 21, born in Pakistan, based Matawan NJ.
-- DevOps engineer with 4+ years experience. Currently DevOps Engineer @ Davidson Kempner Capital Management, New York (Sep 2026 — present). Previously Cloud Engineer @ Astro Intelligence Labs (Jul 2023 — Sep 2026). Before that, Cloud Solutions Engineer @ Chief Technology Group (Jun 2021 — Jun 2023).
-- Davidson Kempner has no published duty list yet. Do not invent responsibilities for that role. Title, firm, city, and dates only.
-- Education: Rutgers University, BS Computer Science, class of 2027 (Sep 2023 — Jan 2027). Based in Matawan, NJ; works in New York.
+- DevOps engineer with 4+ years experience. Currently DevOps / Platform Engineer (contract) @ Davidson Kempner Capital Management, New York (Sep 2026 — present). Previously Cloud Engineer @ Astro Intelligence Labs (Jul 2023 — Sep 2026). Before that, Cloud Solutions Engineer @ Chief Technology Group (Jun 2021 — Jun 2023).
+- Davidson Kempner work, from his resume: self-service AKS onboarding (CLI, GitHub Actions, Terraform, Azure identity); reusable Azure SQL Terraform with JSON inputs and optional geo-replication; fixed a production Datadog Cluster Agent auth incident from External Secrets token rotation (DEV, UAT, prod); decommissioned 2 legacy AKS clusters and 27 resources, projected $15k+ annual savings pending billing verification; CI/CD for branch deploys, config-only releases, and AKS promotion (Helm, ACR, workload identity, Key Vault). Do not add duties beyond these.
+- Education: Rutgers University, BS Computer Science, December 2026. Dean's List. Based in Matawan, NJ; works in New York.
 - Not actively recruiting. Employed. Still reachable at ryanmohammadamir@gmail.com.
 - Strongest stack: Azure (admin associate cert), Terraform, Bicep, GitHub Actions, Python, PowerShell, Bash, Cosmos DB, Service Bus.
-- Notable achievements at Astro Intelligence Labs: cut idle compute costs 25% via runbooks; administered Azure Virtual Desktop for 100+ users via Nerdio. At Chief Technology Group: resolved 85% of tickets on first contact. Project metric, not an employer claim: sub-200ms API p95.
+- Notable achievements at Astro Intelligence Labs: cut idle compute costs 25% via runbooks; Azure Virtual Desktop for 100+ users via Nerdio with 99.9% session reliability. At Chief Technology Group: resolved 85% of tickets on first contact. Project metric, not an employer claim: sub-200ms API p95.
 - Featured projects: CardWise (product flagship — Next.js/TypeScript on Vercel; deterministic card ranking over a maintained catalog + demo wallet; case study at /projects/cardwise/; demo cardwise-alpha.vercel.app; source private), CloudPulse (Azure optimization console — Next.js + FastAPI + Entra ID + OpenRouter/Grok; findings/cost/copilot; k8s/Helm host map; Architecture Lab at /lab/cloudpulse/; github.com/ryana79/cloudpulse-azure-optimizer; live cloudpulse-ai.com), Platform Control Room (Azure IDP / GitOps; platformcontrolroom.com), Incident Postmortem Manager, Azure Serverless User Manager (sub-200ms p95), Glight Cutz (Flask, 500+ clients).
 - Certs: Azure Administrator Associate (Jan 2026), Azure Fundamentals, AWS Cloud Practitioner, AT&T Tech Academy.
 - Best contact: ryanmohammadamir@gmail.com.
@@ -789,10 +789,10 @@ If asked anything you don't know, say so briefly and suggest emailing Ryan.`;
       return 'Strongest stack: Azure (Administrator Associate), Terraform, Bicep, GitHub Actions, Python, PowerShell, Bash, Cosmos DB, and Service Bus.';
     }
     if (has('work', 'job', 'role', 'davidson', 'kempner', 'astro', 'employ', 'open')) {
-      return 'Ryan is a DevOps Engineer at Davidson Kempner Capital Management in New York, since September 2026. Before that, Cloud Engineer at Astro Intelligence Labs (Jul 2023–Sep 2026), and Cloud Solutions Engineer at Chief Technology Group (Jun 2021–Jun 2023). No duty list is published for Davidson Kempner. He is employed, not actively recruiting.';
+      return 'Ryan is a contract DevOps / Platform Engineer at Davidson Kempner Capital Management in New York, since September 2026. Recent work: self-service AKS onboarding, Azure SQL Terraform, a Datadog Cluster Agent auth fix, and decommissioning 2 legacy AKS clusters. Before that, Cloud Engineer at Astro Intelligence Labs (Jul 2023–Sep 2026) and Cloud Solutions Engineer at Chief Technology Group (Jun 2021–Jun 2023).';
     }
     if (has('school', 'rutgers', 'education', 'college', 'study')) {
-      return 'Rutgers University, BS Computer Science, class of 2027 (Sep 2023–Jan 2027). He is based in Matawan, NJ, and works in New York.';
+      return 'Rutgers University, BS Computer Science, December 2026. Dean\'s List. He is based in Matawan, NJ, and works in New York.';
     }
     if (has('cert', 'certification')) {
       return 'Certs: Azure Administrator Associate (Jan 2026), Azure Fundamentals, AWS Cloud Practitioner, and AT&T Technology Academy.';
