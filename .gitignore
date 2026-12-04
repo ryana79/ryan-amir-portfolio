@@ -62,5 +62,8 @@ temp/
 *cv*.pdf
 *CV*.pdf
 
-# Allowlist the public resume used on site
+# Full résumé with phone — keep locally only, never commit
+images/Ryan_Amir_Resume.full.pdf
+
+# Allowlist the public resume used on site (phone redacted)
 !images/Ryan_Amir_Resume.pdf
