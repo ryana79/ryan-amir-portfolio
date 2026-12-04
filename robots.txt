@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Public résumé is served at /api/resume without a phone number; discourage indexing.
+Disallow: /api/resume
+Disallow: /images/Ryan_Amir_Resume.pdf

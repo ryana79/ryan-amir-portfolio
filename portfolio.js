@@ -20,6 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFilter();
   initSubjectChips();
   initContactForm();
+  initResumeLink();
   initSmoothScroll();
   initCtaMini();
   initAgent();
@@ -600,6 +601,20 @@ function initFilter() {
       });
       updateCount(visible, items.length);
     });
+  });
+}
+
+/* ============================================
+   RÉSUMÉ (gated path; PDF has no phone)
+   ============================================ */
+function initResumeLink() {
+  const link = document.querySelector('[data-resume-link]');
+  if (!link) return;
+  link.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    const url = link.getAttribute('href') || '/api/resume';
+    window.open(url, '_blank', 'noopener,noreferrer');
   });
 }
 
