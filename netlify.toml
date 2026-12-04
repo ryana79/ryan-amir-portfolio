@@ -11,6 +11,18 @@
   to = "/.netlify/functions/agent"
   status = 200
 
+[[redirects]]
+  from = "/api/resume"
+  to = "/.netlify/functions/resume"
+  status = 200
+
+# Force résumé through the function (bot filtering + noindex); PDF on disk has no phone.
+[[redirects]]
+  from = "/images/Ryan_Amir_Resume.pdf"
+  to = "/api/resume"
+  status = 302
+  force = true
+
 # SPA fallback for Architecture Lab only (after API rewrite)
 [[redirects]]
   from = "/lab/cloudpulse/*"
@@ -30,3 +42,8 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/images/Ryan_Amir_Resume.pdf"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
