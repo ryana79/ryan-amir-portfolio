@@ -388,6 +388,7 @@ function initAgent() {
     const s = q.toLowerCase();
     const has = (...words) => words.some(w => s.includes(w));
 
+    if (/\b(davidson|kempner|dkcm|hedge fund|current (?:role|job|employer|company|work)|at work|work now|works? (?:for|at)|his employer|his company)\b/i.test(q)) return 'Ryan has worked as a contract DevOps Engineer at Davidson Kempner Capital Management in New York since September 2026. You can explore his independent projects in the portfolio.';
     if (has('cardwise', 'card wise', 'rewards')) {
       return 'CardWise is a credit-card rewards optimizer. Next.js and TypeScript on Vercel, ranking a maintained catalog plus a demo wallet. Case study at /projects/cardwise/. The demo is cardwise-alpha.vercel.app. Source is private.';
     }
@@ -401,7 +402,7 @@ function initAgent() {
       return 'Strongest stack: Azure (Administrator Associate), Terraform, Bicep, GitHub Actions, Python, PowerShell, Bash, Cosmos DB, and Service Bus.';
     }
     if (has('work', 'job', 'role', 'davidson', 'kempner', 'astro', 'employ', 'open')) {
-      return 'Ryan is a contract DevOps / Platform Engineer at Davidson Kempner Capital Management in New York, since September 2026. Recent work: self-service AKS onboarding, Azure SQL Terraform, a Datadog Cluster Agent auth fix, and decommissioning 2 legacy AKS clusters. Before that, Cloud Engineer at Astro Intelligence Labs (Jul 2023–Sep 2026) and Cloud Solutions Engineer at Chief Technology Group (Jun 2021–Jun 2023).';
+      return 'Ryan is a DevOps Engineer in New York. He previously worked at Astro Intelligence Labs and Chief Technology Group.';
     }
     if (has('school', 'rutgers', 'education', 'college', 'study')) {
       return 'Rutgers University, BS Computer Science, December 2026. Dean\'s List. He is based in Matawan, NJ, and works in New York.';

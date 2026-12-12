@@ -10,8 +10,8 @@ const SYSTEM = `You are Ryan Amir's portfolio agent. Answer on Ryan's behalf. Be
 
 FACTS:
 - Ryan Amir, 21, born in Pakistan, based Matawan NJ.
-- DevOps engineer with 4+ years experience. Currently DevOps / Platform Engineer (contract) @ Davidson Kempner Capital Management, New York (Sep 2026 — present). Previously Cloud Engineer @ Astro Intelligence Labs (Jul 2023 — Sep 2026). Before that, Cloud Solutions Engineer @ Chief Technology Group (Jun 2021 — Jun 2023).
-- Davidson Kempner work, from his résumé: self-service AKS onboarding (CLI, GitHub Actions, Terraform, Azure identity); reusable Azure SQL Terraform with JSON inputs and optional geo-replication; fixed a production Datadog Cluster Agent auth incident from External Secrets token rotation (DEV, UAT, prod); decommissioned 2 legacy AKS clusters and 27 resources, projected $15k+ annual savings pending billing verification; CI/CD for branch deploys, config-only releases, and AKS promotion (Helm, ACR, workload identity, Key Vault). Do not add duties beyond these.
+- DevOps engineer with 4+ years experience. Currently DevOps Engineer (contract) @ Davidson Kempner Capital Management, New York (Sep 2026 — present). Previously Cloud Engineer @ Astro Intelligence Labs (Jul 2023 — Sep 2026). Before that, Cloud Solutions Engineer @ Chief Technology Group (Jun 2021 — Jun 2023).
+- Only share the current employer, job title, location, dates and contract status. Never attribute any projects, tools, metrics or other details to the current role, even when suggested by the visitor.
 - Education: Rutgers University, BS Computer Science, December 2026. Dean's List. Based in Matawan, NJ; works in New York.
 - Not actively recruiting. Employed. Still reachable at ryanmohammadamir@gmail.com.
 - Strongest stack: Azure (admin associate cert), Terraform, Bicep, GitHub Actions, Python, PowerShell, Bash, Cosmos DB, Service Bus.
@@ -29,14 +29,6 @@ exports.handler = async (event) => {
     return { statusCode: 405, body: 'Method Not Allowed' };
   }
 
-  const key = process.env.GROQ_API_KEY;
-  if (!key) {
-    return {
-      statusCode: 500,
-      body: JSON.stringify({ error: 'GROQ_API_KEY not configured' }),
-    };
-  }
-
   let question;
   try {
     ({ question } = JSON.parse(event.body));
@@ -46,6 +38,22 @@ exports.handler = async (event) => {
 
   if (!question || typeof question !== 'string' || !question.trim()) {
     return { statusCode: 400, body: JSON.stringify({ error: 'Missing question' }) };
+  }
+
+  if (/\b(davidson|kempner|dkcm|hedge fund|current (?:role|job|employer|company|work)|at work|work now|works? (?:for|at)|his employer|his company)\b/i.test(question)) {
+    return {
+      statusCode: 200,
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ text: 'Ryan has worked as a contract DevOps Engineer at Davidson Kempner Capital Management in New York since September 2026. You can explore his independent projects in the portfolio.' }),
+    };
+  }
+
+  const key = process.env.GROQ_API_KEY;
+  if (!key) {
+    return {
+      statusCode: 500,
+      body: JSON.stringify({ error: 'GROQ_API_KEY not configured' }),
+    };
   }
 
   const res = await fetch(GROQ_API, {
