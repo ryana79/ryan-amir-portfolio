@@ -3,6 +3,7 @@
    ============================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
+  initSkyline();
   initScrollProgress();
   initNavigation();
   initTimelineDraw();
@@ -14,6 +15,67 @@ document.addEventListener('DOMContentLoaded', () => {
   initAgent();
   initKeyboardShortcuts();
 });
+
+function initSkyline() {
+  const hero = document.querySelector('.hero');
+  const button = hero?.querySelector('.motion-toggle');
+  const scene = hero?.querySelector('.skyline');
+  if (!scene || !button) return;
+
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const mouse = matchMedia('(hover: hover) and (pointer: fine)');
+  let paused = false;
+  try { paused = localStorage.getItem('landscape-paused') === 'true'; }
+  catch { /* Storage may be unavailable in private browsing. */ }
+  let inView = true;
+
+  function move(x, y) {
+    scene.style.setProperty('--sky-x', x * -8 + 'px');
+    scene.style.setProperty('--sky-y', y * -5 + 'px');
+    scene.style.setProperty('--ridge-x', x * 14 + 'px');
+    scene.style.setProperty('--ridge-y', y * 9 + 'px');
+  }
+  function onPointer(event) {
+    if (event.pointerType !== 'mouse') return;
+    const rect = hero.getBoundingClientRect();
+    move(2 * (event.clientX - rect.left) / rect.width - 1,
+         2 * (event.clientY - rect.top) / rect.height - 1);
+  }
+  function center() { move(0, 0); }
+  function update() {
+    const suspended = document.hidden || !inView;
+    hero.classList.toggle('animated', !reduced.matches);
+    hero.classList.toggle('paused', paused);
+    hero.classList.toggle('offscreen', suspended);
+    button.hidden = reduced.matches;
+    button.setAttribute('aria-label', (paused ? 'Play' : 'Pause') + ' landscape animation');
+    if (!paused && !suspended && !reduced.matches && mouse.matches) {
+      hero.addEventListener('pointermove', onPointer);
+      hero.addEventListener('pointerleave', center);
+    } else {
+      hero.removeEventListener('pointermove', onPointer);
+      hero.removeEventListener('pointerleave', center);
+      center();
+    }
+  }
+
+  button.addEventListener('click', () => {
+    paused = !paused;
+    try { localStorage.setItem('landscape-paused', String(paused)); }
+    catch { /* The control still works for this visit. */ }
+    update();
+  });
+  reduced.addEventListener('change', update);
+  mouse.addEventListener('change', update);
+  document.addEventListener('visibilitychange', update);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      update();
+    }).observe(hero);
+  }
+  update();
+}
 
 function initNavigation() {
   const links = [...document.querySelectorAll('.site-nav a')];

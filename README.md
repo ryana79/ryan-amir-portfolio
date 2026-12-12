@@ -11,6 +11,10 @@ Personal site for Ryan Amir, DevOps Engineer at Davidson Kempner. Live at [ryana
 - Dev-only Tweaks panel: React + Babel, loaded only with `?tweaks=1`
 - **CloudPulse Architecture Lab:** Vite + React + React Flow (`lab-app/`) → publish to `/lab/cloudpulse/` (built on Netlify)
 
+## Homepage animation
+
+The sunset uses CSS transforms and two SVGs in `images/`. Mouse movement shifts the sky and ridgeline. Touch screens use the same slow animation without requiring a gesture. The scene pauses offscreen, respects reduced motion and remembers the visitor’s pause setting when local storage is available.
+
 ## Structure
 
 ```
