@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="description" content="Ryan Amir — DevOps Engineer at Davidson Kempner. 4+ years across Azure, Terraform, and platform engineering, based in Matawan, NJ." />
-  <meta property="og:title" content="Ryan Amir — Folio №07 / Edition 2026" />
+  <meta property="og:title" content="Ryan Amir — DevOps &amp; Platform Engineer" />
   <meta property="og:description" content="DevOps Engineer at Davidson Kempner. Azure, Terraform, and platform engineering from Matawan, NJ." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://ryanamir.online/" />
@@ -14,12 +14,12 @@
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Ryan Amir — DevOps Engineer · Portfolio 2026" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Ryan Amir — Folio №07 / Edition 2026" />
+  <meta name="twitter:title" content="Ryan Amir — DevOps &amp; Platform Engineer" />
   <meta name="twitter:description" content="DevOps Engineer at Davidson Kempner. Azure, Terraform, and platform engineering." />
   <meta name="twitter:image" content="https://ryanamir.online/images/og-share.png" />
-  <meta name="theme-color" content="#06070a" />
+  <meta name="theme-color" content="#080f11" />
   <link rel="canonical" href="https://ryanamir.online/" />
-  <title>Ryan Amir — Folio №07 / Edition 2026</title>
+  <title>Ryan Amir — DevOps &amp; Platform Engineer</title>
 
   <script type="application/ld+json">
   {
@@ -56,8 +56,8 @@
         "@type": "WebSite",
         "@id": "https://ryanamir.online/#website",
         "url": "https://ryanamir.online/",
-        "name": "Ryan Amir — Folio №07",
-        "description": "DevOps Engineer at Davidson Kempner — Azure, Terraform, platform engineering, and shipped product surfaces.",
+        "name": "Ryan Amir — DevOps & Platform Engineer",
+        "description": "DevOps Engineer at Davidson Kempner — Azure, Terraform, platform engineering, and developer tools.",
         "publisher": { "@id": "https://ryanamir.online/#person" }
       }
     ]
@@ -66,18 +66,16 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300..700;1,300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:ital,wght@0,300..700;1,300..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="portfolio.css" />
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
   <link rel="alternate icon" href="images/favicon.png" type="image/png" />
 
-  <!-- React + Babel only for the Tweaks panel (localhost or ?tweaks=1) -->
+  <!-- React + Babel only for the Tweaks panel (?tweaks=1) -->
   <script>
     (function () {
-      var host = location.hostname;
-      var local = host === 'localhost' || host === '127.0.0.1' || host === '';
-      var enabled = local || /(?:^|[?&])tweaks=1(?:&|$)/.test(location.search);
+      var enabled = /(?:^|[?&])tweaks=1(?:&|$)/.test(location.search);
       if (!enabled) return;
       window.__TWEAKS_ENABLED__ = true;
       function load(src, type) {
@@ -106,163 +104,159 @@
 
 <a class="skip-link" href="#folio">Skip to work</a>
 
-<!-- ============================================
-     BOOT OVERLAY
-     ============================================ -->
-<div id="boot" class="boot" aria-hidden="true">
-  <div class="boot-inner">
-    <div class="boot-brand"><span class="brand-glyph">◢◤</span><span>RYAN_AMIR</span><span class="boot-meta">/ folio.v26</span></div>
-    <div class="boot-lines" id="boot-lines"></div>
-    <div class="boot-bar"><div class="boot-bar-fill" id="boot-fill"></div></div>
-    <div class="boot-pct" id="boot-pct">0%</div>
-  </div>
-</div>
-
-<!-- Mouse spotlight -->
-<div class="spotlight" aria-hidden="true"></div>
-
-<!-- ============================================
-     ANIMATED BACKGROUND
-     ============================================ -->
-<canvas id="bg-canvas" aria-hidden="true"></canvas>
-<div class="bg-grid" aria-hidden="true"></div>
-<div class="bg-vignette" aria-hidden="true"></div>
-<div class="bg-noise" aria-hidden="true"></div>
-
-<!-- Scroll progress -->
 <div class="scroll-progress" aria-hidden="true"><span></span></div>
-
-<!-- ============================================
-     TOP STATUS BAR
-     ============================================ -->
 <div class="topbar" role="banner">
-  <div class="topbar-inner">
-    <div class="brand">
-      <span class="brand-glyph">◢◤</span>
-      <span class="brand-name">RYAN_AMIR</span>
-      <span class="brand-sep">/</span>
-      <span class="brand-role">devops.v26</span>
-    </div>
-
-    <div class="status-cluster" aria-label="Availability">
-      <span class="stat">
-        <i class="stat-dot ok"></i>
-        <span class="stat-key">STATUS</span>
-        <span class="stat-val">EMPLOYED</span>
-      </span>
-      <span class="stat">
-        <span class="stat-key">FOCUS</span>
-        <span class="stat-val">DEVOPS · AZURE · PLATFORM</span>
-      </span>
-      <span class="stat">
-        <span class="stat-key">BASE</span>
-        <span class="stat-val">NJ · NYC</span>
-      </span>
-      <span class="stat clock">
-        <span class="stat-key">UTC</span>
-        <span class="stat-val" data-stat="clock">--:--:--</span>
-      </span>
-    </div>
+  <div class="container topbar-inner">
+    <a class="identity" href="#home" aria-label="Ryan Amir, home">
+      <svg width="36" height="32" viewBox="0 0 36 32" fill="none" aria-hidden="true">
+        <path d="M2 27 17 4l15 23H13l5-8 5 8" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round" />
+      </svg>
+      <span>Ryan Amir</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#folio">Work</a>
+      <a href="#coursework">Coursework</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="github-link" href="https://github.com/ryana79">GitHub <span>↗</span></a>
   </div>
 </div>
-
-<!-- ============================================
-     LEFT RAIL NAV
-     ============================================ -->
-<nav class="rail-nav" aria-label="Primary">
-  <ol>
-    <li><a href="#home" class="active" data-num="00"><span class="rail-line"></span><span class="rail-label">INDEX</span></a></li>
-    <li><a href="#about" data-num="01"><span class="rail-line"></span><span class="rail-label">PROFILE</span></a></li>
-    <li><a href="#practice" data-num="02"><span class="rail-line"></span><span class="rail-label">PRACTICE</span></a></li>
-    <li><a href="#folio" data-num="03"><span class="rail-line"></span><span class="rail-label">FOLIO</span></a></li>
-    <li><a href="#contact" data-num="04"><span class="rail-line"></span><span class="rail-label">CONTACT</span></a></li>
-  </ol>
-</nav>
-
-<nav class="mobile-nav" aria-label="Mobile sections">
-  <a href="#home" class="active">00</a>
-  <a href="#about">01</a>
-  <a href="#practice">02</a>
-  <a href="#folio">03</a>
-  <a href="#contact">04</a>
-</nav>
-
-<!-- ============================================
-     HERO / INDEX
-     ============================================ -->
+<main>
 <header id="home" class="hero">
-  <div class="container hero-inner" id="main">
-    <div class="hero-meta">
-      <span class="meta-line"><span class="meta-key">// edition</span> <span class="meta-val">07 · MMXXVI</span></span>
-      <span class="meta-line"><span class="meta-key">// build</span> <span class="meta-val" id="build-hash">a7f3e2c</span></span>
-      <span class="meta-line"><span class="meta-key">// dispatch</span> <span class="meta-val">40.4°N 74.2°W</span></span>
-    </div>
-
-    <h1 class="hero-title" data-scramble>
-      <span class="line line-1"><span class="hero-word">CLOUD</span><span class="hero-word italic">infrastructure,</span></span>
-      <span class="line line-2"><span class="hero-word">QUIETLY</span></span>
-      <span class="line line-3"><span class="hero-word italic">engineered.</span><span class="hero-rule" aria-hidden="true"></span></span>
-    </h1>
-
-    <p class="hero-availability">
-      <i class="stat-dot ok"></i>
-      <span class="now-k">NOW</span>
-      <span>DevOps / Platform · Davidson Kempner · New York</span>
-    </p>
-
-    <p class="hero-lede">
-      I'm <strong>Ryan Amir</strong>, DevOps / Platform Engineer at Davidson Kempner.
-      I design Azure platforms, Terraform modules, and
-      the kind of monitoring that warns you before the customer does. Four-plus years in,
-      <em>still learning the quiet craft</em> of systems that don't fall over.
-    </p>
-
-    <div class="hero-cta">
-      <a href="#folio" class="btn btn-primary">
-        <span class="btn-glyph">▶</span>
-        <span>See the work</span>
-      </a>
-      <a href="/api/resume" target="_blank" rel="noopener nofollow" class="btn btn-ghost" data-resume-link download="Ryan_Amir_Resume.pdf">
-        <span>résumé.pdf</span>
-        <span class="btn-glyph">↓</span>
-      </a>
-      <a href="#contact" class="btn btn-ghost btn-mini">
-        <span>Start a thread</span>
-        <span class="btn-glyph">↗</span>
-      </a>
-    </div>
-
-    <!-- TERMINAL — secondary, below primary CTA -->
-    <div class="terminal" role="region" aria-label="Session log">
-      <div class="term-chrome">
-        <span class="term-dot r"></span>
-        <span class="term-dot y"></span>
-        <span class="term-dot g"></span>
-        <span class="term-path">~/ryan-amir/agent.log</span>
-        <span class="term-status"><i class="stat-dot ok"></i> READY</span>
+  <div class="container intro">
+    <div class="intro-copy">
+      <div class="location"><i class="stat-dot ok"></i> New Jersey &amp; New York</div>
+      <h1>Ryan <em>Amir</em></h1>
+      <p class="role">DevOps &amp; Platform Engineer</p>
+      <p class="intro-note">At <strong>Davidson Kempner</strong>, I build tools that help teams set up Kubernetes workloads and deploy applications on Azure.</p>
+      <div class="intro-actions">
+        <a href="#folio" class="btn btn-primary">View work <span aria-hidden="true">↓</span></a>
+        <a href="/api/resume" class="btn btn-ghost" target="_blank" rel="noopener nofollow" data-resume-link>Résumé <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="term-body" id="term-body" aria-live="polite"></div>
     </div>
-  </div>
-
-  <!-- Marquee underneath -->
-  <div class="hero-marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>AZURE</span><i>◆</i><span>TERRAFORM</span><i>◆</i><span>BICEP</span><i>◆</i><span>GITHUB ACTIONS</span><i>◆</i><span>PYTHON</span><i>◆</i><span>POWERSHELL</span><i>◆</i><span>COSMOS DB</span><i>◆</i><span>SERVICE BUS</span><i>◆</i><span>NERDIO</span><i>◆</i><span>OBSERVABILITY</span><i>◆</i>
-      <span>AZURE</span><i>◆</i><span>TERRAFORM</span><i>◆</i><span>BICEP</span><i>◆</i><span>GITHUB ACTIONS</span><i>◆</i><span>PYTHON</span><i>◆</i><span>POWERSHELL</span><i>◆</i><span>COSMOS DB</span><i>◆</i><span>SERVICE BUS</span><i>◆</i><span>NERDIO</span><i>◆</i><span>OBSERVABILITY</span><i>◆</i>
-    </div>
+    <img class="terrain" src="images/terrain.svg" alt="" width="840" height="550" fetchpriority="high"/>
   </div>
 </header>
 
-<!-- ============================================
-     §01 PROFILE
-     ============================================ -->
+<section id="folio" class="section">
+  <div class="container">
+    <div class="work-head">
+      <div class="section-head"><span class="section-num">01 /</span><h2 class="section-title">Selected work</h2></div>
+      <div class="filter-bar" role="group" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+        <button class="filter-btn" data-filter="cloud" aria-pressed="false">Cloud</button>
+        <button class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+        <span id="filter-count" aria-live="polite" class="sr-only">6 projects</span>
+      </div>
+    </div>
+    <div class="projects">
+      <article class="portfolio-item" data-category="cloud">
+        <a href="/lab/cloudpulse/" class="preview" aria-label="Explore CloudPulse">
+          <img src="images/cloudpulse.webp" alt="CloudPulse interface" width="960" height="522" loading="lazy"/>
+        </a>
+        <div class="project-body">
+          <span class="eyebrow">Azure · FastAPI · Next.js</span>
+          <h3>CloudPulse</h3>
+          <p>Find unusual spending in an Azure subscription and trace it to the resources involved. Explore a sample deployment in the architecture lab.</p>
+          <div class="links"><a href="/lab/cloudpulse/" aria-label="CloudPulse Architecture lab">Architecture lab <span aria-hidden="true">→</span></a><a href="https://cloudpulse-ai.com/" aria-label="CloudPulse Live app">Live app <span aria-hidden="true">↗</span></a><a href="https://github.com/ryana79/cloudpulse-azure-optimizer" aria-label="CloudPulse Code">Code <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      <article class="portfolio-item" data-category="web">
+        <a href="/projects/cardwise/" class="preview" aria-label="Explore CardWise">
+          <img src="images/cardwise.webp" alt="CardWise interface" width="960" height="522" loading="lazy"/>
+        </a>
+        <div class="project-body">
+          <span class="eyebrow">Next.js · TypeScript</span>
+          <h3>CardWise</h3>
+          <p>Compare the rewards on cards you already own before checking out. Try a sample wallet to see how the ranking changes with the purchase.</p>
+          <div class="links"><a href="/projects/cardwise/" aria-label="CardWise Case study">Case study <span aria-hidden="true">→</span></a><a href="https://cardwise-alpha.vercel.app/" aria-label="CardWise Live demo">Live demo <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      <article class="portfolio-item" data-category="cloud">
+        <a href="https://platformcontrolroom.com/" class="preview" aria-label="Explore Platform Control Room">
+          <img src="images/platform.webp" alt="Platform Control Room interface" width="960" height="522" loading="lazy"/>
+        </a>
+        <div class="project-body">
+          <span class="eyebrow">Terraform · Kubernetes · Argo CD</span>
+          <h3>Platform Control Room</h3>
+          <p>Turn a workload request into infrastructure and deployment files, then check the configuration against policy.</p>
+          <div class="links"><a href="https://platformcontrolroom.com/" aria-label="Platform Control Room Live demo">Live demo <span aria-hidden="true">↗</span></a><a href="https://github.com/ryana79/platform-control-room" aria-label="Platform Control Room Code">Code <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      <article class="portfolio-item" data-category="cloud">
+        <a href="https://incident-postmortem-manager.netlify.app/" class="preview" aria-label="Explore Incident Postmortem Manager">
+          <img src="images/postmortem_manager.webp" alt="Incident Postmortem Manager interface" width="960" height="522" loading="lazy"/>
+        </a>
+        <div class="project-body">
+          <span class="eyebrow">React · Azure Functions · Cosmos DB</span>
+          <h3>Incident Postmortem Manager</h3>
+          <p>Document an incident, review contributing factors and search earlier reports for recurring problems.</p>
+          <div class="links"><a href="https://incident-postmortem-manager.netlify.app/" aria-label="Incident Postmortem Manager Live demo">Live demo <span aria-hidden="true">↗</span></a><a href="https://github.com/ryana79/incident-postmortem-manager" aria-label="Incident Postmortem Manager Code">Code <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      <article class="portfolio-item" data-category="cloud">
+        <a href="https://azure-user-manager.netlify.app/" class="preview" aria-label="Explore Azure Serverless User Manager">
+          <img src="images/azure_user_manager_img.webp" alt="Azure Serverless User Manager interface" width="960" height="522" loading="lazy"/>
+        </a>
+        <div class="project-body">
+          <span class="eyebrow">Python · Azure Functions · Bicep</span>
+          <h3>Azure Serverless User Manager</h3>
+          <p>Manage users through a serverless API backed by Cosmos DB. Bicep templates provision the infrastructure.</p>
+          <div class="links"><a href="https://azure-user-manager.netlify.app/" aria-label="Azure Serverless User Manager Live demo">Live demo <span aria-hidden="true">↗</span></a><a href="https://github.com/ryana79/azure-serverless-user-management" aria-label="Azure Serverless User Manager Code">Code <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+      <article class="portfolio-item" data-category="web">
+        <a href="https://barbershop-appointments.onrender.com/" class="preview" aria-label="Explore Glight Cutz">
+          <img src="images/barbershopimage.webp" alt="Glight Cutz interface" width="960" height="522" loading="lazy"/>
+        </a>
+        <div class="project-body">
+          <span class="eyebrow">Flask · Python · PostgreSQL</span>
+          <h3>Glight Cutz</h3>
+          <p>Book a haircut online and choose an available time. The scheduling system serves more than 500 barbershop clients.</p>
+          <div class="links"><a href="https://barbershop-appointments.onrender.com/" aria-label="Glight Cutz Live site">Live site <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="coursework" class="section section-alt">
+  <div class="container">
+    <div class="section-head"><span class="section-num">02 /</span><h2 class="section-title">Coursework</h2></div>
+    <p class="course-context">Rutgers University · Fall 2026 · Built with Gian Cases</p>
+    <div class="courses">
+      <article>
+        <span class="eyebrow">CS 440 · Python / NumPy</span>
+        <h3>Introduction to Artificial Intelligence</h3>
+        <p>When should a robot stop walking and take another reading? We compared two search strategies on 72 simulated ships. Our robot took more readings and walked much less.</p>
+        <figure class="chart">
+          <figcaption>Mean moves per search · 144 pairs</figcaption>
+          <div>Most likely cell <strong>871</strong></div>
+          <div>Lowest expected cost <strong>198</strong></div>
+          <p>Mean sensor readings rose from 33 to 95.</p>
+        </figure>
+        <a class="text-link" href="https://github.com/ryana79/coursework-portfolio/tree/main/intro-to-ai">View three AI projects ↗</a>
+      </article>
+      <article>
+        <span class="eyebrow">CS 416 · C / Linux</span>
+        <h3>Operating Systems Design</h3>
+        <p>We built a thread scheduler, a virtual memory manager and a file system. Our tests write files large enough to need indirect blocks, then check which files survive a remount.</p>
+        <ul class="os-links">
+          <li><a href="https://github.com/ryana79/coursework-portfolio/tree/main/operating-systems-design/threads">Thread scheduler <span>PSJF / MLFQ ↗</span></a></li>
+          <li><a href="https://github.com/ryana79/coursework-portfolio/tree/main/operating-systems-design/virtual-memory">Virtual memory <span>512 TLB entries ↗</span></a></li>
+          <li><a href="https://github.com/ryana79/coursework-portfolio/tree/main/operating-systems-design/rufs">RU File System <span>81 checks ↗</span></a></li>
+        </ul>
+        <a class="text-link" href="https://github.com/ryana79/coursework-portfolio/tree/main/operating-systems-design">View four systems projects ↗</a>
+      </article>
+    </div>
+    <a class="text-link all-courses" href="https://github.com/ryana79/coursework-portfolio">Browse all eight courses on GitHub ↗</a>
+  </div>
+</section>
+
 <section id="about" class="section">
   <div class="container">
-    <div class="section-head">
-      <span class="section-num">$ profile --read</span>
-      <h2 class="section-title" data-scramble>Profile<span class="section-rule"></span><em class="section-mark">01</em></h2>
-    </div>
+    <div class="section-head"><span class="section-num">03 /</span><h2 class="section-title">About me</h2></div>
 
     <div class="profile-grid">
       <!-- LEFT: portrait card -->
@@ -271,15 +265,15 @@
           <img src="images/ryan-portrait.jpg" alt="Ryan Amir" width="506" height="900" loading="lazy" />
           <div class="portrait-scan"></div>
           <div class="portrait-meta">
-            <span>RA · 2005</span>
-            <span class="portrait-id">ID/RA-007</span>
+            <span>Ryan Amir</span>
+            <span class="portrait-id">NJ / NY</span>
           </div>
         </div>
 
         <dl class="spec-list">
           <div><dt>BORN</dt><dd>Pakistan · 2005</dd></div>
           <div><dt>BASED</dt><dd>Matawan, NJ</dd></div>
-          <div><dt>STUDIES</dt><dd>Rutgers · CS '27</dd></div>
+          <div><dt>STUDIES</dt><dd>Rutgers · CS '26</dd></div>
           <div><dt>READS</dt><dd>Documentation, mostly</dd></div>
           <div><dt>DRINKS</dt><dd>Coffee, no sugar</dd></div>
           <div><dt>STACK</dt><dd>Azure · TF · Py · GHA</dd></div>
@@ -289,17 +283,10 @@
       <!-- RIGHT: bio + tabs -->
       <div class="profile-body">
         <p class="bio-lead">
-          A 21-year-old computer-science student at Rutgers, born in Pakistan and
-          now based on the Jersey shore. DevOps / Platform Engineer at Davidson Kempner in New York, on contract.
-          Four-plus years quietly translating fragile
-          spreadsheets and brittle servers into <em>repeatable, observable</em>
-          Azure infrastructure — the kind that lets a team sleep through the night.
+          I was born in Pakistan and now live in Matawan, New Jersey. I work in New York as a contract DevOps and Platform Engineer at <em>Davidson Kempner</em>.
         </p>
         <p class="bio-body">
-          Work sits at the seam between platform engineering and the web:
-          Terraform modules, GitHub Actions, Bicep templates, and a stubborn
-          insistence that the front-end of a system should be as considered
-          as its plumbing.
+          I like finding the parts of a deployment that still depend on someone remembering a step. Recently I built a CLI that lets teams onboard to Azure Kubernetes Service and Terraform modules that standardize how they create Azure SQL databases.
         </p>
 
         <!-- Proof metrics (moved out of hero) -->
@@ -307,22 +294,22 @@
           <div class="stat-card">
             <span class="stat-card-num" data-count="4">4</span>
             <span class="stat-card-unit">+</span>
-            <span class="stat-card-label">years · cloud and devops</span>
+            <span class="stat-card-label">years in cloud and DevOps</span>
           </div>
           <div class="stat-card">
             <span class="stat-card-num" data-count="25">25</span>
             <span class="stat-card-unit">%</span>
-            <span class="stat-card-label">avg. infra cost reduction shipped</span>
+            <span class="stat-card-label">lower idle compute costs</span>
           </div>
           <div class="stat-card">
             <span class="stat-card-num" data-count="100">100</span>
             <span class="stat-card-unit">+</span>
-            <span class="stat-card-label">virtual desktops administered</span>
+            <span class="stat-card-label">virtual desktop users</span>
           </div>
           <div class="stat-card">
             <span class="stat-card-num" data-count="200">200</span>
             <span class="stat-card-unit">ms</span>
-            <span class="stat-card-label">api p95 — sub-target</span>
+            <span class="stat-card-label">API p95 target</span>
           </div>
         </div>
 
@@ -467,8 +454,9 @@
             </div>
             <p>Bachelor of Science · Computer Science. December 2026. Dean's List.</p>
             <div class="edu-tags">
-              <span>algorithms</span><span>distributed-systems</span><span>os</span><span>networks</span>
+              <span>artificial intelligence</span><span>algorithms</span><span>distributed-systems</span><span>os</span><span>networks</span>
             </div>
+            <a class="text-link" href="#coursework">Explore coursework ↑</a>
           </div>
         </div>
 
@@ -477,26 +465,19 @@
   </div>
 </section>
 
-<!-- ============================================
-     §02 PRACTICE
-     ============================================ -->
 <section id="practice" class="section section-alt">
   <div class="container">
-    <div class="section-head">
-      <span class="section-num">$ practice --list</span>
-      <h2 class="section-title" data-scramble>Practice<span class="section-rule"></span><em class="section-mark">02</em></h2>
-    </div>
+    <div class="section-head"><span class="section-num">04 /</span><h2 class="section-title">How I work</h2></div>
 
     <div class="practice-grid">
       <article class="module">
         <div class="module-head">
-          <span class="module-num">MOD_01</span>
+          <span class="module-num">01</span>
           <span class="module-light"></span>
         </div>
-        <h3 class="module-title">Cloud<br/><em>Engineering</em></h3>
+        <h3 class="module-title">Cloud<br/><em>engineering</em></h3>
         <p>
-          Azure landing zones, Terraform/Bicep, AVD, cost controls — skip vague
-          migrations without an owner or a metric.
+          I use Terraform and Bicep to make Azure deployments repeatable, then track usage to find idle resources.
         </p>
         <ul class="module-tags">
           <li>Azure</li><li>Terraform</li><li>Bicep</li><li>CI/CD</li><li>Observability</li>
@@ -505,12 +486,12 @@
 
       <article class="module">
         <div class="module-head">
-          <span class="module-num">MOD_02</span>
+          <span class="module-num">02</span>
           <span class="module-light"></span>
         </div>
         <h3 class="module-title">Platform<br/><em>&amp; GitOps</em></h3>
         <p>
-          IDPs, policy gates, drift, and pipelines where the happy path is default.
+          I put policy checks in the deployment pipeline so teams can catch configuration errors before a release.
         </p>
         <ul class="module-tags">
           <li>GitOps</li><li>Policy</li><li>Kubernetes</li><li>GHA</li><li>Cost</li>
@@ -519,12 +500,12 @@
 
       <article class="module">
         <div class="module-head">
-          <span class="module-num">MOD_03</span>
+          <span class="module-num">03</span>
           <span class="module-light"></span>
         </div>
-        <h3 class="module-title">Product<br/><em>surfaces</em></h3>
+        <h3 class="module-title">Developer<br/><em>tools</em></h3>
         <p>
-          React/Next when the platform needs a UI — same care as the plumbing.
+          I build CLIs and dashboards that help teams inspect costs, trace incidents and see what changed.
         </p>
         <ul class="module-tags">
           <li>React</li><li>Next.js</li><li>TypeScript</li><li>Flask</li><li>Design</li>
@@ -534,284 +515,13 @@
   </div>
 </section>
 
-<!-- ============================================
-     §03 FOLIO
-     ============================================ -->
-<section id="folio" class="section">
-  <div class="container">
-    <div class="section-head">
-      <span class="section-num">$ folio --since 2023</span>
-      <h2 class="section-title" data-scramble>Folio<span class="section-rule"></span><em class="section-mark">03</em></h2>
-    </div>
-
-    <div class="filter-bar" role="toolbar" aria-label="Filter projects">
-      <span class="filter-key">FILTER:</span>
-      <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">all</button>
-      <button type="button" class="filter-btn" data-filter="cloud" aria-pressed="false">cloud-engineering</button>
-      <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">web-development</button>
-      <span class="filter-count" id="filter-count" aria-live="polite">05 / 05</span>
-    </div>
-
-    <!-- Featured: CardWise -->
-    <article class="feature-project portfolio-item" data-category="web">
-      <div class="feat-grid">
-        <div class="feat-media">
-          <a href="https://cardwise-alpha.vercel.app/" target="_blank" rel="noopener noreferrer" class="feat-media-link">
-            <picture>
-              <source srcset="images/cardwise.webp" type="image/webp" />
-              <img src="images/cardwise.png" alt="CardWise credit card rewards optimizer" width="1024" height="553" loading="lazy" />
-            </picture>
-            <div class="feat-overlay">
-              <span class="feat-overlay-chip">live · demo wallet</span>
-              <span class="feat-overlay-link">open ↗</span>
-            </div>
-          </a>
-        </div>
-        <div class="feat-body">
-          <span class="feat-tag"><i class="stat-dot ok"></i> FEATURED · PRODUCT · 2026</span>
-          <h3 class="feat-title">CardWise — <em>swipe the right card.</em></h3>
-          <p class="feat-desc">
-            A personalized credit-card recommendation platform that ranks your wallet
-            by estimated dollars back for a purchase — spending category, reward preferences,
-            fees, and valuation stance. Educational estimates, not financial advice.
-          </p>
-
-          <div class="feat-mini-dash">
-            <div class="mini-stat">
-              <span class="mini-key">stack</span>
-              <span class="mini-val">Next.js · TypeScript · Vercel</span>
-            </div>
-            <div class="mini-stat">
-              <span class="mini-key">role</span>
-              <span class="mini-val">product + engineering</span>
-            </div>
-            <div class="mini-stat">
-              <span class="mini-key">status</span>
-              <span class="mini-val"><i class="stat-dot ok"></i> live demo</span>
-            </div>
-            <div class="mini-stat">
-              <span class="mini-key">year</span>
-              <span class="mini-val">2026</span>
-            </div>
-          </div>
-
-          <ul class="feat-outcomes">
-            <li><span class="fo-key">problem</span><span class="fo-val">The “right card” for a purchase is non-obvious across issuers and valuations.</span></li>
-            <li><span class="fo-key">built</span><span class="fo-val">Deterministic ranking over a maintained catalog + demo wallet — no signup to try.</span></li>
-            <li><span class="fo-key">outcome</span><span class="fo-val">Explainable dollars-back estimates with clear assumptions.</span></li>
-          </ul>
-
-          <div class="feat-cta-row">
-            <a href="/projects/cardwise/" class="btn btn-primary">
-              <span class="btn-glyph">▶</span>
-              <span>View case study</span>
-            </a>
-            <a href="https://cardwise-alpha.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-              <span>Open demo</span>
-              <span class="btn-glyph">↗</span>
-            </a>
-            <span class="btn btn-ghost btn-disabled" title="Repository is private" aria-disabled="true">
-              <span>source · private</span>
-            </span>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Flagship: CloudPulse -->
-    <article class="case-strip case-strip-flagship portfolio-item" data-category="cloud">
-      <div class="case-strip-grid">
-        <div class="case-strip-media">
-          <a href="https://www.cloudpulse-ai.com/" target="_blank" rel="noopener noreferrer">
-            <picture>
-              <source srcset="images/cloudpulse.webp" type="image/webp" />
-              <img src="images/cloudpulse.png" alt="CloudPulse Azure optimization console" width="1600" height="870" loading="lazy" />
-            </picture>
-          </a>
-        </div>
-        <div class="case-strip-body">
-          <span class="feat-tag"><i class="stat-dot ok"></i> FLAGSHIP · AZURE · 2026</span>
-          <h3>CloudPulse — Azure optimization console</h3>
-          <p class="feat-desc">
-            Brings resource inventory, cost visibility, operational findings, and an
-            AI-assisted copilot into one engineering-focused interface for Azure teams.
-          </p>
-          <ul class="feat-outcomes">
-            <li><span class="fo-key">stack</span><span class="fo-val">Next.js · FastAPI · Entra ID · OpenRouter/Grok</span></li>
-            <li><span class="fo-key">built</span><span class="fo-val">Findings engine, cost/anomaly views, MSAL auth path, demo/mock mode.</span></li>
-            <li><span class="fo-key">host</span><span class="fo-val">k8s/Helm charts + Render API blueprint — not Portal cosplay.</span></li>
-          </ul>
-          <details class="case-block">
-            <summary>Case notes</summary>
-            <div class="case-body">
-              <p><strong>Context.</strong> Azure cost and hygiene signals scatter across Advisor, Cost Management, and Resource Graph.</p>
-              <p><strong>Architecture.</strong></p>
-              <ul>
-                <li>Next.js web app with MSAL for Microsoft Entra ID.</li>
-                <li>FastAPI backend: inventory ingest, cost series, findings rules, copilot chat.</li>
-                <li>Demo/mock fixtures so recruiters can explore without tenant credentials.</li>
-                <li>Deploy artifacts: Kubernetes/Helm for the app itself; Render for the API demo path.</li>
-              </ul>
-              <p><strong>Tradeoff.</strong> First-class DEMO_MODE over requiring a live subscription to understand the product.</p>
-              <p><strong>Demo path.</strong> Open live app → explore summary/findings → or open the Architecture Lab on this site.</p>
-              <p class="case-links">
-                <a href="https://www.cloudpulse-ai.com/" target="_blank" rel="noopener noreferrer">Live ↗</a>
-                <a href="https://github.com/ryana79/cloudpulse-azure-optimizer" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                <a href="/lab/cloudpulse/">Architecture Lab ↗</a>
-              </p>
-            </div>
-          </details>
-          <div class="feat-cta-row">
-            <a href="/lab/cloudpulse/" class="btn btn-primary">
-              <span class="btn-glyph">▶</span>
-              <span>Open Architecture Lab</span>
-            </a>
-            <a href="https://www.cloudpulse-ai.com/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-              <span>Open live app</span>
-              <span class="btn-glyph">↗</span>
-            </a>
-            <a href="https://github.com/ryana79/cloudpulse-azure-optimizer" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-              <span>View source</span>
-              <span class="btn-glyph">↗</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Case: Platform Control Room (compact) -->
-    <article class="case-strip case-strip-compact">
-      <div class="case-strip-grid">
-        <div class="case-strip-media">
-          <a href="https://platformcontrolroom.com/" target="_blank" rel="noopener noreferrer">
-            <picture>
-              <source srcset="images/platform.webp" type="image/webp" />
-              <img src="images/platform.png" alt="Platform Control Room dashboard" width="1600" height="870" loading="lazy" />
-            </picture>
-          </a>
-        </div>
-        <div class="case-strip-body">
-          <span class="feat-tag">CASE · PLATFORM · 2026</span>
-          <h3>Platform Control Room</h3>
-          <p class="feat-desc">
-            Internal developer platform for Azure onboarding, policy gates, GitOps,
-            drift, and cost — one room for platform ops.
-          </p>
-          <div class="feat-cta-row">
-            <a href="https://platformcontrolroom.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-              <span>Open live app</span>
-              <span class="btn-glyph">↗</span>
-            </a>
-            <a href="https://github.com/ryana79/platform-control-room" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-              <span>View source</span>
-              <span class="btn-glyph">↗</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </article>
-
-    <!-- Supporting grid -->
-    <div class="folio-grid">
-      <article class="folio-card portfolio-item" data-category="cloud">
-        <a href="https://incident-postmortem-manager.netlify.app" target="_blank" rel="noopener noreferrer">
-          <div class="folio-media">
-            <picture>
-              <source srcset="images/postmortem_manager.webp" type="image/webp" />
-              <img src="images/postmortem_manager.png" alt="Incident Postmortem Manager" width="1600" height="870" loading="lazy" />
-            </picture>
-          </div>
-          <div class="folio-meta">
-            <div class="folio-row">
-              <span class="folio-num">PROJ/03</span>
-              <span class="folio-year">2026</span>
-              <span class="folio-light"></span>
-            </div>
-            <h3>Incident Postmortem Manager</h3>
-            <p>Turn incidents into searchable learning — Azure + React + Cosmos DB with AI-assisted RCA.</p>
-            <div class="folio-tags">
-              <span>azure</span><span>react</span><span>cosmosdb</span><span>ai</span>
-            </div>
-            <span class="folio-arrow">View details →</span>
-          </div>
-        </a>
-      </article>
-
-      <article class="folio-card portfolio-item" data-category="cloud">
-        <a href="https://azure-user-manager.netlify.app/" target="_blank" rel="noopener noreferrer">
-          <div class="folio-media">
-            <picture>
-              <source srcset="images/azure_user_manager_img.webp" type="image/webp" />
-              <img src="images/azure_user_manager_img.png" alt="Azure Serverless User Manager" width="1600" height="870" loading="lazy" />
-            </picture>
-          </div>
-          <div class="folio-meta">
-            <div class="folio-row">
-              <span class="folio-num">PROJ/04</span>
-              <span class="folio-year">2025</span>
-              <span class="folio-light"></span>
-            </div>
-            <h3>Azure Serverless User Manager</h3>
-            <p>Serverless user API under 200ms p95 — Python Functions, Cosmos DB, full Bicep IaC.</p>
-            <div class="folio-tags">
-              <span>azure</span><span>functions</span><span>bicep</span><span>python</span>
-            </div>
-            <span class="folio-arrow">View details →</span>
-          </div>
-        </a>
-      </article>
-
-      <article class="folio-card portfolio-item" data-category="web">
-        <a href="https://barbershop-appointments.onrender.com/" target="_blank" rel="noopener noreferrer">
-          <div class="folio-media">
-            <picture>
-              <source srcset="images/barbershopimage.webp" type="image/webp" />
-              <img src="images/barbershopimage.png" alt="Glight Cutz Booking System" width="1024" height="553" loading="lazy" />
-            </picture>
-          </div>
-          <div class="folio-meta">
-            <div class="folio-row">
-              <span class="folio-num">PROJ/05</span>
-              <span class="folio-year">2024</span>
-              <span class="folio-light"></span>
-            </div>
-            <h3>Glight Cutz · Booking System</h3>
-            <p>Flask booking for a real shop — 500+ clients, ~30% retention lift.</p>
-            <div class="folio-tags">
-              <span>python</span><span>flask</span><span>postgres</span>
-            </div>
-            <span class="folio-arrow">View details →</span>
-          </div>
-        </a>
-      </article>
-    </div>
-
-    <div class="folio-foot">
-      <span class="folio-foot-meta">flagships: CardWise · CloudPulse · more on github</span>
-      <a href="https://github.com/ryana79" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-        <span>github.com/ryana79</span>
-        <span class="btn-glyph">↗</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================
-     §04 CONTACT
-     ============================================ -->
 <section id="contact" class="section section-alt">
   <div class="container">
-    <div class="section-head">
-      <span class="section-num">$ contact --open</span>
-      <h2 class="section-title" data-scramble>Contact<span class="section-rule"></span><em class="section-mark">04</em></h2>
-    </div>
+    <div class="section-head"><span class="section-num">05 /</span><h2 class="section-title">Contact</h2></div>
 
     <div class="contact-grid">
       <div class="contact-info">
-        <p class="contact-lead">
-          Working on infrastructure, a product, or a question about how a platform should be run?
-          Want to argue about Terraform module design? <em>Write in.</em> I read every note.
-        </p>
+        <p class="contact-lead">Have a question about a project or an Azure deployment? <em>Get in touch.</em></p>
 
         <ul class="contact-list">
           <li>
@@ -843,10 +553,7 @@
 
       <form id="contact-form" class="contact-form" action="https://formspree.io/f/mkgjjkwj" method="POST">
         <div class="form-chrome">
-          <span class="term-dot r"></span>
-          <span class="term-dot y"></span>
-          <span class="term-dot g"></span>
-          <span class="term-path">~/compose --to ryan</span>
+          <span class="term-path">Send a message</span>
         </div>
         <div class="form-body">
           <label>
@@ -883,13 +590,14 @@
 <!-- ============================================
      COLOPHON
      ============================================ -->
+</main>
 <footer class="colophon">
   <div class="container">
     <div class="colo-grid">
       <div class="colo-block colo-now">
         <div class="colo-brand">
           <span class="brand-glyph">◢◤</span>
-          <span class="brand-name">RYAN_AMIR</span>
+          <span class="brand-name">Ryan Amir</span>
           <span class="now-light"></span>
         </div>
         <span class="colo-key">// now</span>
@@ -903,11 +611,12 @@
       <div class="colo-block">
         <span class="colo-key">// index</span>
         <ul>
-          <li><a href="#home">00 · home</a></li>
-          <li><a href="#about">01 · profile</a></li>
-          <li><a href="#practice">02 · practice</a></li>
-          <li><a href="#folio">03 · folio</a></li>
-          <li><a href="#contact">04 · contact</a></li>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#folio">Work</a></li>
+          <li><a href="#coursework">Coursework</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#practice">How I work</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
       <div class="colo-block">
@@ -918,31 +627,24 @@
           <li><a href="mailto:ryanmohammadamir@gmail.com">email ↗</a></li>
         </ul>
       </div>
-      <div class="colo-block">
-        <span class="colo-key">// system</span>
-        <ul class="sys-list">
-          <li><span>build</span><span id="footer-hash">a7f3e2c</span></li>
-          <li><span>region</span><span>east-us · nj</span></li>
-          <li><span>edition</span><span>№07</span></li>
-        </ul>
-      </div>
+
     </div>
     <div class="colo-foot">
       <span>© 2026 Ryan Amir · all rights reserved.</span>
-      <span>edition №07 · MMXXVI · printed on the open web</span>
+
       <a href="#home" class="to-top">↑ back to top</a>
     </div>
   </div>
 </footer>
 
 <!-- ============================================
-     AGENT CHAT (Claude)
+     AGENT CHAT
      ============================================ -->
-<div id="agent-launcher" class="agent-launcher" role="button" tabindex="0" aria-label="Ask Ryan's agent (press /)">
+<div id="agent-launcher" class="agent-launcher" role="button" tabindex="0" aria-label="Ask about Ryan (press /)">
   <span class="agent-ring"></span>
   <span class="agent-pulse"></span>
   <span class="agent-glyph">◇</span>
-  <span class="agent-text">ASK · AGENT</span>
+  <span class="agent-text">Ask about Ryan</span>
   <kbd class="agent-kbd">/</kbd>
 </div>
 
@@ -962,13 +664,13 @@
     </div>
   </div>
   <div class="agent-suggest">
-    <button class="agent-chip">What's his strongest stack?</button>
+    <button class="agent-chip">What did Ryan build at Rutgers?</button>
     <button class="agent-chip">Tell me about CardWise</button>
     <button class="agent-chip">Tell me about CloudPulse</button>
     <button class="agent-chip">Where does he work now?</button>
   </div>
   <form class="agent-input" id="agent-form">
-    <input type="text" id="agent-input" placeholder="ask the agent…" autocomplete="off" />
+    <input type="text" id="agent-input" aria-label="Question about Ryan" placeholder="ask the agent…" autocomplete="off" />
     <button type="submit" aria-label="Send">▶</button>
   </form>
 </div>

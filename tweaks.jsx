@@ -6,9 +6,7 @@ const TWEAK_DEFAULTS = /*EDITMODE-BEGIN*/{
   "accent": "mint",
   "bgIntensity": 1.0,
   "showAgent": true,
-  "showRail": true,
-  "density": "regular",
-  "showTerminal": true
+  "density": "regular"
 }/*EDITMODE-END*/;
 
 const ACCENT_PRESETS = {
@@ -35,12 +33,6 @@ function applyTweaks(t) {
   const panel = document.getElementById('agent-panel');
   if (agent) agent.style.display = t.showAgent ? '' : 'none';
   if (panel && !t.showAgent) panel.hidden = true;
-
-  const rail = document.querySelector('.rail-nav');
-  if (rail) rail.style.display = t.showRail ? '' : 'none';
-
-  const term = document.querySelector('.terminal');
-  if (term) term.style.display = t.showTerminal ? '' : 'none';
 
   // Density
   if (t.density === 'compact') {
@@ -92,16 +84,6 @@ function PortfolioTweaks() {
         label="Agent chat"
         value={t.showAgent}
         onChange={(v) => setTweak('showAgent', v)}
-      />
-      <TweakToggle
-        label="Rail navigation"
-        value={t.showRail}
-        onChange={(v) => setTweak('showRail', v)}
-      />
-      <TweakToggle
-        label="Hero terminal"
-        value={t.showTerminal}
-        onChange={(v) => setTweak('showTerminal', v)}
       />
     </TweaksPanel>
   );

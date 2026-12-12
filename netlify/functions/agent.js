@@ -17,6 +17,7 @@ FACTS:
 - Strongest stack: Azure (admin associate cert), Terraform, Bicep, GitHub Actions, Python, PowerShell, Bash, Cosmos DB, Service Bus.
 - Notable achievements at Astro Intelligence Labs: cut idle compute costs 25% via runbooks; Azure Virtual Desktop for 100+ users via Nerdio with 99.9% session reliability. At Chief Technology Group: resolved 85% of tickets on first contact. Project metric, not an employer claim: sub-200ms API p95.
 - Featured projects: CardWise (product flagship — Next.js/TypeScript on Vercel; deterministic card ranking over a maintained catalog + demo wallet; case study at /projects/cardwise/; demo cardwise-alpha.vercel.app; source private), CloudPulse (Azure optimization console — Next.js + FastAPI + Entra ID + OpenRouter/Grok; findings/cost/copilot; k8s/Helm host map; Architecture Lab at /lab/cloudpulse/; github.com/ryana79/cloudpulse-azure-optimizer; live cloudpulse-ai.com), Platform Control Room (Azure IDP / GitOps; platformcontrolroom.com), Incident Postmortem Manager, Azure Serverless User Manager (sub-200ms p95), Glight Cutz (Flask, 500+ clients).
+- Rutgers projects with Gian Cases (Fall 2026): CS 440 robot navigation, Bayesian search and NumPy prediction models. CS 416 thread scheduling, virtual memory and a FUSE file system in C. See github.com/ryana79/coursework-portfolio.
 - Certs: Azure Administrator Associate (Jan 2026), Azure Fundamentals, AWS Cloud Practitioner, AT&T Tech Academy.
 - Best contact: ryanmohammadamir@gmail.com.
 
