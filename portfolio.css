@@ -277,6 +277,14 @@ html { scroll-padding-top: var(--topbar-h); }
 .portfolio-item:nth-child(2) .preview, .portfolio-item:nth-child(5) .preview { background:linear-gradient(125deg,#394267,#242b49); }
 .portfolio-item:nth-child(3) .preview, .portfolio-item:nth-child(6) .preview { background:linear-gradient(125deg,#364969,#172434); }
 .project-body, .courses article { padding:clamp(22px,2.3vw,36px); display:flex; flex-direction:column; flex:1; align-items:flex-start; }
+.project-nextgen { grid-column:1 / -1; }
+.project-nextgen .preview { padding:0; background:#101217; }
+.project-nextgen .preview img { aspect-ratio:auto; border-radius:0; }
+.project-nextgen .preview:hover img { transform:scale(1.025); }
+@media (min-width: 900px) {
+  .project-nextgen { flex-direction:row; }
+  .project-nextgen .preview { width:50%; display:grid; align-items:center; }
+}
 .projects h3, .courses h3 { font:650 clamp(23px,2vw,32px)/1.25 var(--display); letter-spacing:-.04em; margin:10px 0; }
 .projects p, .courses p, .course-context, .bio-body, .module p { font:450 16px/1.7 var(--display); color:var(--text-2); }
 .links { flex-wrap:wrap; gap:12px 24px; margin-top:auto; padding-top:24px; }
