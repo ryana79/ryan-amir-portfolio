@@ -1,3 +1,9 @@
+# Opt out of Google generative AI training and non-Search grounding (Gemini, etc.).
+# Does not affect Google Search indexing or ranking.
+# https://developers.google.com/crawling/docs/google-extended
+User-agent: Google-Extended
+Disallow: /
+
 User-agent: *
 Allow: /
 
