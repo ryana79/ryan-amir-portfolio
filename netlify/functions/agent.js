@@ -29,6 +29,8 @@ exports.handler = async (event) => {
     return { statusCode: 405, body: 'Method Not Allowed' };
   }
 
+  const badSize = { statusCode: 413, body: JSON.stringify({ error: 'Question too long' }) };
+  if (Buffer.byteLength(event.body || '') > 32768) return badSize;
   let question;
   try {
     ({ question } = JSON.parse(event.body));
@@ -39,6 +41,8 @@ exports.handler = async (event) => {
   if (!question || typeof question !== 'string' || !question.trim()) {
     return { statusCode: 400, body: JSON.stringify({ error: 'Missing question' }) };
   }
+
+  if (question.length > 6000) return badSize;
 
   if (/\b(davidson|kempner|dkcm|hedge fund|current (?:role|job|employer|company|work)|at work|work now|works? (?:for|at)|his employer|his company)\b/i.test(question)) {
     return {
@@ -76,7 +80,7 @@ exports.handler = async (event) => {
   });
 
   if (!res.ok) {
-    const err = await res.text();
+    const err = 'Assistant temporarily unavailable';
     return { statusCode: 502, body: JSON.stringify({ error: err }) };
   }
 
