@@ -7,6 +7,15 @@
   NODE_VERSION = "22"
 
 [[redirects]]
+  from = "/api/ship"
+  to = "/.netlify/functions/ship"
+  status = 200
+  [redirects.rate_limit]
+    window_limit = 60
+    window_size = 60
+    aggregate_by = ["ip", "domain"]
+
+[[redirects]]
   from = "/api/agent"
   to = "/.netlify/functions/agent"
   status = 200

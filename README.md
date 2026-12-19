@@ -66,3 +66,16 @@ See [docs/lab-data.md](docs/lab-data.md) for demo vs real data boundaries.
 - Cloud Engineer @ Astro Intelligence Labs (Jul 2023 — Sep 2026)
 - Cloud Solutions Engineer @ Chief Technology Group (Jun 2021 — Jun 2023)
 - Rutgers University, BS Computer Science, December 2026
+
+### Ship search inference
+
+GET [/api/ship](https://ryanamir.online/api/ship) for feature order, test metrics
+and an example. POST the example as JSON for predicted remaining moves.
+The Netlify function logs version, status and compute duration per request.
+It emits Server-Timing and excludes feature values from application logs.
+Run `node scripts/check-ship.cjs` to test invalid requests and compare the
+JavaScript estimate against the Python export over 1,000 sequential local HTTP
+calls. A local run with logging off measured 564 requests/s and 5.86 ms p95,
+including the HTTP client. Hosted performance will differ.
+
+Generate netlify/models/ship.json with [the coursework exporter](https://github.com/ryana79/coursework-portfolio/blob/main/intro-to-ai/project3/export_model.py).
