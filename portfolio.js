@@ -390,11 +390,14 @@ function initAgent() {
 
     if (/\b(davidson|kempner|dkcm|hedge fund|current (?:role|job|employer|company|work)|at work|work now|works? (?:for|at)|his employer|his company)\b/i.test(q)) return 'Ryan has worked as a contract DevOps Engineer at Davidson Kempner Capital Management in New York since September 2026. You can explore his independent projects in the portfolio.';
     if (has('cardwise', 'card wise', 'rewards')) {
-      return 'CardWise is a credit-card rewards optimizer. Next.js and TypeScript on Vercel, ranking a maintained catalog plus a demo wallet. Case study at /projects/cardwise/. The demo is cardwise-alpha.vercel.app. Source is private.';
+      return 'CardWise is a credit-card rewards optimizer. Next.js and TypeScript on Vercel, ranking cards with reward caps, fees and a wallet-specific cache. Case study at /projects/cardwise/. The demo is cardwise-alpha.vercel.app. Source is private.';
     }
     if (has('cloudpulse', 'cloud pulse')) {
-      return 'CloudPulse is an Azure optimization console: Next.js, FastAPI, Entra ID, and OpenRouter/Grok. It covers findings, cost, and a copilot. The architecture lab is at /lab/cloudpulse/, the app is cloudpulse-ai.com, and the source is github.com/ryana79/cloudpulse-azure-optimizer.';
+      return 'CloudPulse is an Azure optimization console: Next.js, FastAPI, Entra ID, and OpenRouter/Grok. It traces Azure cost spikes and has a forecasting CLI for Azure and AWS cost exports. The architecture lab is at /lab/cloudpulse/, the app is cloudpulse-ai.com, and the source is github.com/ryana79/cloudpulse-azure-optimizer.';
     }
+    if (has('platform control room')) return 'The portal validates Kubernetes deployments. In a separate recovery lab, a Go controller restored a scaled-down workload in a median of 1.99 seconds across five GitHub Actions trials. See platformcontrolroom.com.';
+    if (has('postmortem')) return 'Incident Postmortem Manager records status changes on a timeline and supports OpenTelemetry traces for API writes. Try incident-postmortem-manager.netlify.app.';
+    if (has('serverless user')) return 'The demo lets you list and create sample users. PowerShell supports the same workflow and checks the compiled Azure infrastructure template. Try azure-user-manager.netlify.app.';
     if (has('coursework', 'rutgers', 'cs 416', 'cs 440', 'operating systems', 'artificial intelligence')) {
       return 'Ryan studied computer science at Rutgers. He and Gian Cases built robot search policies and prediction models in Python, plus a scheduler, virtual memory manager and file system in C. Explore the projects at github.com/ryana79/coursework-portfolio.';
     }
