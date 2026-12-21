@@ -18,7 +18,7 @@ The sunset uses CSS transforms and two SVGs in `images/`. Mouse movement shifts 
 ## Structure
 
 ```
-├── index.html                 # Six projects, Rutgers coursework and experience
+├── index.html                 # Eight projects, Rutgers coursework and experience
 ├── portfolio.css / portfolio.js
 ├── projects/cardwise/         # Static CardWise case study
 ├── lab-app/                   # Architecture Lab source (Vite)

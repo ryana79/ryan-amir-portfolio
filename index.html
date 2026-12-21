@@ -173,10 +173,21 @@
         <button class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
         <button class="filter-btn" data-filter="cloud" aria-pressed="false">Cloud</button>
         <button class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
-        <span id="filter-count" aria-live="polite" class="sr-only">7 projects</span>
+        <span id="filter-count" aria-live="polite" class="sr-only">8 projects</span>
       </div>
     </div>
     <div class="projects">
+      <article class="portfolio-item project-inferenceops" id="inferenceops" data-category="cloud">
+        <a href="https://inferenceops.pages.dev/" class="preview" aria-label="Explore InferenceOps">
+          <img src="images/inferenceops.webp" alt="Two prediction routes with a 139 ms spike on the primary route" width="960" height="522" loading="lazy"/>
+        </a>
+        <div class="project-body">
+          <span class="eyebrow">Kubernetes · Prometheus · MLflow</span>
+          <h3>InferenceOps</h3>
+          <p>How can a load test fail with p99 latency under 34 ms? I served a robot search model on Kubernetes and found two requests the load generator never sent. Explore the recorded tests and replay a canary rollout.</p>
+          <div class="links"><a href="https://inferenceops.pages.dev/" aria-label="InferenceOps interactive demo">Interactive demo <span aria-hidden="true">↗</span></a><a href="https://inferenceops.pages.dev/#load" aria-label="InferenceOps load tests">Load tests <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </article>
       <article class="portfolio-item" data-category="cloud">
         <a href="/lab/cloudpulse/" class="preview" aria-label="Explore CloudPulse">
           <img src="images/cloudpulse.webp" alt="CloudPulse interface" width="960" height="522" loading="lazy"/>

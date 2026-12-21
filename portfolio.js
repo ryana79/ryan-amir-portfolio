@@ -392,6 +392,9 @@ function initAgent() {
     if (has('cardwise', 'card wise', 'rewards')) {
       return 'CardWise is a credit-card rewards optimizer. Next.js and TypeScript on Vercel, ranking cards with reward caps, fees and a wallet-specific cache. Case study at /projects/cardwise/. The demo is cardwise-alpha.vercel.app. Source is private.';
     }
+    if (has('inferenceops', 'inference ops')) {
+      return 'Ryan built InferenceOps to serve a robot search model on Kubernetes. Compare recorded k6 load tests, see why he kept ridge regression and replay a manual canary at https://inferenceops.pages.dev/.';
+    }
     if (has('cloudpulse', 'cloud pulse')) {
       return 'CloudPulse is an Azure optimization console: Next.js, FastAPI, Entra ID, and OpenRouter/Grok. It traces Azure cost spikes and has a forecasting CLI for Azure and AWS cost exports. The architecture lab is at /lab/cloudpulse/, the app is cloudpulse-ai.com, and the source is github.com/ryana79/cloudpulse-azure-optimizer.';
     }
@@ -417,7 +420,7 @@ function initAgent() {
       return 'Best contact is ryanmohammadamir@gmail.com. GitHub is github.com/ryana79.';
     }
     if (has('project', 'built', 'ship')) {
-      return 'Featured work: CardWise, CloudPulse, Platform Control Room (platformcontrolroom.com), Incident Postmortem Manager, Azure Serverless User Manager, and Glight Cutz.';
+      return 'Featured work: InferenceOps, CardWise, CloudPulse, Platform Control Room (platformcontrolroom.com), Incident Postmortem Manager, Azure Serverless User Manager, and Glight Cutz.';
     }
     return 'That is not in the notes. Email Ryan at ryanmohammadamir@gmail.com and he can answer it directly.';
   }
