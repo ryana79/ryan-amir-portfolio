@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-/** Common crawlers and scripted clients — not a full block list; PDF is phone-free regardless. */
+/** Common crawlers and scripted clients — not a full block list; the visitor PDF renders contact digits as an image. */
 const BOT_UA =
   /bot|crawler|spider|scrapy|curl\/|wget\/|python-requests|java\/|go-http|headless|phantom|slurp|ia_archiver|semrush|ahrefs|petalbot|bytespider|gptbot|chatgpt-user|claudebot|anthropic-ai|ccbot|dataforseo|mj12bot|dotbot|blexbot|serpstat|spbot/i;
 

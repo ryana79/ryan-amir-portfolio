@@ -244,7 +244,7 @@ function initFilter() {
 }
 
 /* ============================================
-   RÉSUMÉ (gated path; PDF has no phone)
+   RÉSUMÉ (gated path; no searchable phone text)
    ============================================ */
 function initResumeLink() {
   const link = document.querySelector('[data-resume-link]');
