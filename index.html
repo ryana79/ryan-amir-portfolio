@@ -179,13 +179,13 @@
     <div class="projects">
       <article class="portfolio-item project-inferenceops" id="inferenceops" data-category="cloud">
         <a href="https://inferenceops.pages.dev/" class="preview" aria-label="Explore InferenceOps">
-          <img src="images/inferenceops.webp" alt="Two prediction routes with a 139 ms spike on the primary route" width="960" height="522" loading="lazy"/>
+          <img src="images/inferenceops-replay.png" alt="InferenceOps dashboard showing NYC taxi latency and prediction error with a robot search tab" width="960" height="522" loading="lazy"/>
         </a>
         <div class="project-body">
           <span class="eyebrow">Kubernetes · Prometheus · MLflow</span>
           <h3>InferenceOps</h3>
-          <p>How can a load test fail with p99 latency under 34 ms? I served a robot search model on Kubernetes and found two requests the load generator never sent. Explore the recorded tests and replay a canary rollout.</p>
-          <div class="links"><a href="https://inferenceops.pages.dev/" aria-label="InferenceOps interactive demo">Interactive demo <span aria-hidden="true">↗</span></a><a href="https://inferenceops.pages.dev/#load" aria-label="InferenceOps load tests">Load tests <span aria-hidden="true">↗</span></a></div>
+          <p>I built two prediction services on Kubernetes. In separate local k6 tests, p99 latency was 14.58 ms across 1,109 NYC taxi trips and 9.09 ms across 1,201 robot search requests.</p>
+          <div class="links"><a href="https://inferenceops.pages.dev/#taxi" aria-label="InferenceOps NYC taxi replay">NYC taxi <span aria-hidden="true">↗</span></a><a href="https://inferenceops.pages.dev/#robot" aria-label="InferenceOps robot search replay">Robot search <span aria-hidden="true">↗</span></a></div>
         </div>
       </article>
       <article class="portfolio-item" data-category="cloud">
@@ -322,7 +322,7 @@
         <dl class="spec-list">
           <div><dt>BORN</dt><dd>Pakistan · 2005</dd></div>
           <div><dt>BASED</dt><dd>Matawan, NJ</dd></div>
-          <div><dt>STUDIES</dt><dd>Rutgers · CS '26</dd></div>
+          <div><dt>DEGREE</dt><dd>Rutgers · B.S. CS ’26</dd></div>
           <div><dt>READS</dt><dd>Documentation, mostly</dd></div>
           <div><dt>DRINKS</dt><dd>Coffee, no sugar</dd></div>
           <div><dt>STACK</dt><dd>Azure · TF · Py · GHA</dd></div>
@@ -494,7 +494,7 @@
               <h3>Rutgers University</h3>
               <span class="edu-date">2023 — DEC '26</span>
             </div>
-            <p>Bachelor of Science · Computer Science. December 2026. Dean's List.</p>
+            <p>Graduated in December 2026 with a B.S. in Computer Science. Dean's List.</p>
             <div class="edu-tags">
               <span>artificial intelligence</span><span>algorithms</span><span>distributed-systems</span><span>os</span><span>networks</span>
             </div>
@@ -646,7 +646,7 @@
         <ul class="now-feed" id="now-feed">
           <li><span class="now-tag ok">now</span><span>DevOps Engineer · New York</span></li>
           <li><span class="now-tag info">shipping</span><span>CardWise · credit-card rewards optimizer</span></li>
-          <li><span class="now-tag info">studying</span><span>Rutgers CS · December 2026</span></li>
+          <li><span class="now-tag info">graduated</span><span>Rutgers CS · December 2026</span></li>
           <li><span class="now-tag ok">cert</span><span>Azure Administrator Associate · Jan 2026</span></li>
         </ul>
       </div>

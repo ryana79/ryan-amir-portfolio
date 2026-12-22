@@ -393,7 +393,7 @@ function initAgent() {
       return 'CardWise is a credit-card rewards optimizer. Next.js and TypeScript on Vercel, ranking cards with reward caps, fees and a wallet-specific cache. Case study at /projects/cardwise/. The demo is cardwise-alpha.vercel.app. Source is private.';
     }
     if (has('inferenceops', 'inference ops')) {
-      return 'Ryan built InferenceOps to serve a robot search model on Kubernetes. Compare recorded k6 load tests, see why he kept ridge regression and replay a manual canary at https://inferenceops.pages.dev/.';
+      return 'Ryan built InferenceOps with two prediction services on Kubernetes. In separate local k6 tests, p99 latency was 14.58 ms across 1,109 NYC taxi trips and 9.09 ms across 1,201 robot search requests. Replay both tests at https://inferenceops.pages.dev/.';
     }
     if (has('cloudpulse', 'cloud pulse')) {
       return 'CloudPulse is an Azure optimization console: Next.js, FastAPI, Entra ID, and OpenRouter/Grok. It traces Azure cost spikes and has a forecasting CLI for Azure and AWS cost exports. The architecture lab is at /lab/cloudpulse/, the app is cloudpulse-ai.com, and the source is github.com/ryana79/cloudpulse-azure-optimizer.';
@@ -402,7 +402,7 @@ function initAgent() {
     if (has('postmortem')) return 'Incident Postmortem Manager records status changes on a timeline and supports OpenTelemetry traces for API writes. Try incident-postmortem-manager.vercel.app.';
     if (has('serverless user')) return 'The demo lets you list and create sample users. PowerShell supports the same workflow and checks the compiled Azure infrastructure template. Try azure-user-manager.netlify.app.';
     if (has('coursework', 'rutgers', 'cs 416', 'cs 440', 'operating systems', 'artificial intelligence')) {
-      return 'Ryan studied computer science at Rutgers. He and Gian Cases built robot search policies and prediction models in Python, plus a scheduler, virtual memory manager and file system in C. Explore the projects at github.com/ryana79/coursework-portfolio.';
+      return 'Ryan graduated from Rutgers in December 2026 with a B.S. in Computer Science. He and Gian Cases built robot search policies and prediction models in Python, plus a scheduler, virtual memory manager and file system in C. Explore the projects at github.com/ryana79/coursework-portfolio.';
     }
     if (has('stack', 'azure', 'terraform', 'skills', 'tools')) {
       return 'Strongest stack: Azure (Administrator Associate), Terraform, Bicep, GitHub Actions, Python, PowerShell, Bash, Cosmos DB, and Service Bus.';
@@ -410,8 +410,8 @@ function initAgent() {
     if (has('work', 'job', 'role', 'davidson', 'kempner', 'astro', 'employ', 'open')) {
       return 'Ryan is a DevOps Engineer in New York. He previously worked at Astro Intelligence Labs and Chief Technology Group.';
     }
-    if (has('school', 'rutgers', 'education', 'college', 'study')) {
-      return 'Rutgers University, BS Computer Science, December 2026. Dean\'s List. He is based in Matawan, NJ, and works in New York.';
+    if (has('school', 'rutgers', 'education', 'college', 'study', 'graduat', 'degree')) {
+      return 'Ryan graduated from Rutgers University in December 2026 with a B.S. in Computer Science. Dean\'s List. He is based in Matawan, NJ, and works in New York.';
     }
     if (has('cert', 'certification')) {
       return 'Certs: Azure Administrator Associate (Jan 2026), Azure Fundamentals, AWS Cloud Practitioner, and AT&T Technology Academy.';
