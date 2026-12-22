@@ -32,7 +32,7 @@ exports.handler = async (event) => {
     'Content-Type': 'application/pdf',
     'Content-Disposition': 'inline; filename="Ryan_Amir_Resume.pdf"',
     'X-Robots-Tag': 'noindex, nofollow, noarchive',
-    'Cache-Control': 'private, max-age=3600',
+    'Cache-Control': 'private, no-store',
   };
 
   if (event.httpMethod === 'HEAD') {
