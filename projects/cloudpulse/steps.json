@@ -1,0 +1,17 @@
+[
+  [
+    "Resource",
+    "vm-analytics-01",
+    "The architecture lab uses a sanitized sample inventory. Start with the analytics VM and identify the resource behind the finding."
+  ],
+  [
+    "Signal",
+    "4.2% CPU",
+    "Average CPU usage over 14 days falls below the demo threshold. A missing cost center tag also makes it harder to assign the expense."
+  ],
+  [
+    "Decision",
+    "Review sizing",
+    "Find the owner, inspect peak demand and check the workload schedule before resizing or deallocating. The lab makes no cloud changes."
+  ]
+]

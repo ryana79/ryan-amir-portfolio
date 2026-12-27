@@ -1,0 +1,12 @@
+[
+  [
+    "NYC taxi",
+    "14.58 ms p99",
+    "The local taxi run covered 1,109 trips. The 99th percentile describes the slow end of request times, independently of prediction accuracy."
+  ],
+  [
+    "Robot search",
+    "9.09 ms p99",
+    "A separate local k6 run sent 1,201 requests for estimates of how many moves a search robot still needed."
+  ]
+]

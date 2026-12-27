@@ -1,0 +1,17 @@
+[
+  [
+    "Scale down",
+    "0 replicas",
+    "Each run starts with a scale-to-zero request in a disposable kind cluster. The workload has an explicit minimum replica count."
+  ],
+  [
+    "Reconcile",
+    "2 s interval",
+    "The Go controller polls a single namespace. It ignores unmarked or deleting deployments and checks the latest state again after a conflicting write."
+  ],
+  [
+    "Restore",
+    "1.99 s median",
+    "Five runs took 1,954, 3,014, 1,990, 2,032 and 1,977 ms from the scale request to restored rollout. The middle value after sorting is 1,990 ms."
+  ]
+]

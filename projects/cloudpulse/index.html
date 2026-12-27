@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CloudPulse · Ryan Amir</title>
+    <meta
+      name="description"
+      content="I built a tool to trace cloud spending to individual resources. Follow a sample virtual machine from a utilization signal to a sizing decision."
+    />
+    <link rel="icon" href="/images/favicon.svg" />
+    <link rel="stylesheet" href="/portfolio.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=JetBrains+Mono&amp;display=swap"
+    />
+  </head>
+  <body class="case">
+    <main class="container">
+      <nav>
+        <a href="/#cloudpulse">← Selected work</a
+        ><a href="/#contact">Contact Ryan ↗</a>
+      </nav>
+      <span class="eyebrow"
+        >Engineering notes / 03 &nbsp; · &nbsp; Azure · FastAPI · Next.js</span
+      >
+      <h1>CloudPulse</h1>
+      <p>
+        I built a tool to trace cloud spending to individual resources. Follow a
+        sample virtual machine from a utilization signal to a sizing decision.
+      </p>
+      <div class="links">
+        <a href="/lab/cloudpulse/" aria-label="CloudPulse Architecture lab"
+          >Architecture lab <span aria-hidden="true">→</span></a
+        ><a href="https://cloudpulse-ai.com/" aria-label="CloudPulse Live app"
+          >Live app <span aria-hidden="true">↗</span></a
+        ><a
+          href="https://github.com/ryana79/cloudpulse-azure-optimizer"
+          aria-label="CloudPulse Code"
+          >Code <span aria-hidden="true">↗</span></a
+        >
+      </div>
+      <div class="overview">
+        <div>
+          <h2>The problem</h2>
+          <p>
+            A spending spike raises two questions. Which resources changed, and
+            who can judge whether the extra capacity is needed? CloudPulse
+            connects resource inventory to findings that a team can investigate.
+          </p>
+          <h2>How I built it</h2>
+          <p>
+            I separated the platform architecture map from the sample inventory.
+            Resource IDs connect each recommendation to its evidence. The static
+            lab lets visitors inspect these relationships without a cloud
+            account.
+          </p>
+        </div>
+        <img
+          src="/images/cloudpulse.webp"
+          alt="CloudPulse interface"
+          width="960"
+          height="522"
+          loading="lazy"
+        />
+      </div>
+      <h2>Inspect sample</h2>
+      <ol class="flow">
+        <li>
+          <span class="eyebrow">01 / Resource</span>
+          <h3>vm-analytics-01</h3>
+          <p>
+            The architecture lab uses a sanitized sample inventory. Start with
+            the analytics VM and identify the resource behind the finding.
+          </p>
+        </li>
+        <li>
+          <span class="eyebrow">02 / Signal</span>
+          <h3>4.2% CPU</h3>
+          <p>
+            Average CPU usage over 14 days falls below the demo threshold. A
+            missing cost center tag also makes it harder to assign the expense.
+          </p>
+        </li>
+        <li>
+          <span class="eyebrow">03 / Decision</span>
+          <h3>Review sizing</h3>
+          <p>
+            Find the owner, inspect peak demand and check the workload schedule
+            before resizing or deallocating. The lab makes no cloud changes.
+          </p>
+        </li>
+      </ol>
+      <h2>What the numbers mean</h2>
+      <p>
+        Low average CPU can hide short peaks or memory pressure. This example
+        supports a review, not a guaranteed saving. The forecasting tool
+        separately compares next-day estimates with actual Azure or AWS export
+        data.
+      </p>
+      <a
+        class="text-link"
+        href="https://github.com/ryana79/cloudpulse-azure-optimizer/tree/main/apps/api/engine"
+        >Inspect the rules ↗</a
+      >
+      <nav>
+        <a href="/#cloudpulse">← Back to CloudPulse</a
+        ><a href="/#gallery">More work →</a>
+      </nav>
+    </main>
+  </body>
+</html>

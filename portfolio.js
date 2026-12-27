@@ -222,6 +222,11 @@ function initFilter() {
     if (count) count.textContent = visible + ' of ' + total + ' projects';
   }
   updateCount(items.length, items.length);
+  buttons.forEach(b => {
+    const key = b.dataset.filter;
+    const n = [...items].filter(item => key === 'all' || item.dataset.category === key).length;
+    b.textContent += ' ' + n;
+  });
 
   buttons.forEach(b => {
     b.addEventListener('click', () => {
@@ -232,6 +237,7 @@ function initFilter() {
       b.classList.add('active');
       b.setAttribute('aria-pressed', 'true');
       const f = b.dataset.filter;
+      history.replaceState({...history.state, projectFilter:f}, '');
       let visible = 0;
       items.forEach(item => {
         const show = f === 'all' || item.dataset.category === f;
@@ -241,6 +247,7 @@ function initFilter() {
       updateCount(visible, items.length);
     });
   });
+  [...buttons].find(b => b.dataset.filter === history.state?.projectFilter)?.click();
 }
 
 /* ============================================
@@ -268,7 +275,10 @@ function initContactForm() {
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     msg.className = 'form-message';
-    msg.textContent = '// transmitting…';
+    const submit = form.querySelector('[type=submit]');
+    if (submit.disabled) return;
+    submit.disabled = true;
+    msg.textContent = 'Sending your message…';
 
     const data = new FormData(form);
     try {
@@ -287,7 +297,9 @@ function initContactForm() {
       }
     } catch (err) {
       msg.className = 'form-message is-error';
-      msg.textContent = '✕ network error · email ryanmohammadamir@gmail.com';
+      msg.textContent = 'Network issue. Try again or email ryanmohammadamir@gmail.com';
+    } finally {
+      submit.disabled = false;
     }
   });
 }
@@ -399,7 +411,7 @@ function initAgent() {
       return 'CloudPulse is an Azure optimization console: Next.js, FastAPI, Entra ID, and OpenRouter/Grok. It traces Azure cost spikes and has a forecasting CLI for Azure and AWS cost exports. The architecture lab is at /lab/cloudpulse/, the app is cloudpulse-ai.com, and the source is github.com/ryana79/cloudpulse-azure-optimizer.';
     }
     if (has('platform control room')) return 'The portal validates Kubernetes deployments. In a separate recovery lab, a Go controller restored a scaled-down workload in a median of 1.99 seconds across five GitHub Actions trials. See platformcontrolroom.com.';
-    if (has('postmortem')) return 'Incident Postmortem Manager records status changes on a timeline and supports OpenTelemetry traces for API writes. Try incident-postmortem-manager.vercel.app.';
+    if (has('postmortem')) return 'Incident Postmortem Manager records status changes on a timeline and supports OpenTelemetry traces for API writes. Try incident-postmortem-manager.netlify.app.';
     if (has('serverless user')) return 'The demo lets you list and create sample users. PowerShell supports the same workflow and checks the compiled Azure infrastructure template. Try azure-user-manager.netlify.app.';
     if (has('coursework', 'rutgers', 'cs 416', 'cs 440', 'operating systems', 'artificial intelligence')) {
       return 'Ryan graduated from Rutgers in December 2026 with a B.S. in Computer Science. He and Gian Cases built robot search policies and prediction models in Python, plus a scheduler, virtual memory manager and file system in C. Explore the projects at github.com/ryana79/coursework-portfolio.';
@@ -456,3 +468,57 @@ function initAgent() {
     c.addEventListener('click', () => ask(c.textContent));
   });
 }
+
+// Keep the initial page independent of lab data and the React architecture app.
+document.querySelectorAll('[data-lab]').forEach(trigger => {
+  const panel = document.getElementById(trigger.getAttribute('aria-controls'));
+  const label = trigger.textContent;
+  let request;
+  function close() {
+    request?.abort();
+    panel.hidden = true;
+    trigger.textContent = label;
+    trigger.setAttribute('aria-expanded','false');
+    trigger.focus({preventScroll:true});
+    trigger.scrollIntoView({block:'nearest'});
+  }
+  trigger.hidden = false;
+  trigger.closest('.feature').addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !panel.hidden) close();
+  });
+  trigger.addEventListener('click', async () => {
+    if (!panel.hidden) return close();
+    panel.hidden = false;
+    trigger.textContent = 'Close preview ×';
+    trigger.setAttribute('aria-expanded','true');
+    panel.innerHTML = '<p role="status">Opening preview…</p>';
+    request = new AbortController();
+    const signal = request.signal;
+    try {
+      const res = await fetch('/projects/'+trigger.dataset.lab+'/steps.json',{signal});
+      if (!res.ok) throw Error('Unavailable');
+      const steps = await res.json();
+      if (signal.aborted) return;
+      panel.innerHTML = '<div class="choices"></div><div aria-live="polite"><strong></strong><p></p></div>';
+      const choices = panel.firstElementChild;
+      steps.forEach(([title,value,detail], i) => {
+        const button = document.createElement('button');
+        button.textContent = '0'+(i+1)+'  '+title;
+        button.setAttribute('aria-pressed','false');
+        button.onclick = () => {
+          for (const item of choices.children) item.setAttribute('aria-pressed',String(item===button));
+          panel.querySelector('strong').textContent = value;
+          panel.querySelector('p').textContent = detail;
+        };
+        choices.append(button);
+      });
+      choices.firstChild.click();
+      if (document.activeElement === trigger || document.activeElement === document.body) {
+        choices.firstChild.focus({preventScroll:true});
+        panel.scrollIntoView({block:'nearest'});
+      }
+    } catch {
+      if (!signal.aborted) panel.innerHTML = '<p role="status">Preview unavailable. The case study includes the full walkthrough.</p>';
+    }
+  });
+});

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>InferenceOps · Ryan Amir</title>
+    <meta
+      name="description"
+      content="I deployed two prediction services on Kubernetes and measured how long callers waited for taxi estimates and robot search predictions."
+    />
+    <link rel="icon" href="/images/favicon.svg" />
+    <link rel="stylesheet" href="/portfolio.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=JetBrains+Mono&amp;display=swap"
+    />
+  </head>
+  <body class="case">
+    <main class="container">
+      <nav>
+        <a href="/#inferenceops">← Selected work</a
+        ><a href="/#contact">Contact Ryan ↗</a>
+      </nav>
+      <span class="eyebrow"
+        >Engineering notes / 02 &nbsp; · &nbsp; Kubernetes · Prometheus ·
+        MLflow</span
+      >
+      <h1>InferenceOps</h1>
+      <p>
+        I deployed two prediction services on Kubernetes and measured how long
+        callers waited for taxi estimates and robot search predictions.
+      </p>
+      <div class="links">
+        <a
+          href="https://inferenceops.pages.dev/#taxi"
+          aria-label="InferenceOps NYC taxi replay"
+          >Taxi replay <span aria-hidden="true">↗</span></a
+        ><a
+          href="https://inferenceops.pages.dev/#robot"
+          aria-label="InferenceOps robot search replay"
+          >Robot replay <span aria-hidden="true">↗</span></a
+        >
+      </div>
+      <div class="overview">
+        <div>
+          <h2>The problem</h2>
+          <p>
+            A model can answer quickly and still give a poor estimate. I
+            separated request timing from prediction error so a reader can
+            examine each question independently.
+          </p>
+          <h2>How I built it</h2>
+          <p>
+            I served the models on Kubernetes and used k6 to measure the two
+            workloads separately. The replay keeps the observations available
+            without requiring visitors to run a cluster.
+          </p>
+        </div>
+        <img
+          src="/images/inferenceops-replay.png"
+          alt="InferenceOps dashboard showing NYC taxi latency and prediction error with a robot search tab"
+          width="960"
+          height="522"
+          loading="lazy"
+        />
+      </div>
+      <h2>Compare tests</h2>
+      <ol class="flow">
+        <li>
+          <span class="eyebrow">01 / NYC taxi</span>
+          <h3>14.58 ms p99</h3>
+          <p>
+            The local taxi run covered 1,109 trips. The 99th percentile
+            describes the slow end of request times, independently of prediction
+            accuracy.
+          </p>
+        </li>
+        <li>
+          <span class="eyebrow">02 / Robot search</span>
+          <h3>9.09 ms p99</h3>
+          <p>
+            A separate local k6 run sent 1,201 requests for estimates of how
+            many moves a search robot still needed.
+          </p>
+        </li>
+      </ol>
+      <h2>What the numbers mean</h2>
+      <p>
+        The input sets and request counts differ. Use these measurements to
+        inspect each workload on its own. Comparing the two numbers alone cannot
+        establish which model performs better in production.
+      </p>
+      <a class="text-link" href="https://inferenceops.pages.dev/"
+        >Open replay dashboard ↗</a
+      >
+      <nav>
+        <a href="/#inferenceops">← Back to InferenceOps</a
+        ><a href="/#gallery">More work →</a>
+      </nav>
+    </main>
+  </body>
+</html>

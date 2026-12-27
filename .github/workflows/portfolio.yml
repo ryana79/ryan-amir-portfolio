@@ -1,0 +1,31 @@
+name: Portfolio browser checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/generate-lab-data.mjs && cd lab-app && npm ci && npm run build
+      - run: npm install --no-save --ignore-scripts playwright@1.66.1 && npx playwright install --with-deps chromium --only-shell
+      - name: Check journeys and measure three cold loads
+        run: |
+          mkdir -p /tmp/base
+          git archive origin/main | tar -x -C /tmp/base
+          python3 -m http.server 8182 -b 127.0.0.1 -d /tmp/base >/tmp/base.log 2>&1 &
+          python3 -m http.server 8181 -b 127.0.0.1 >/tmp/site.log 2>&1 &
+          node scripts/browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portfolio-screens
+          path: screenshots/
+          retention-days: 7
