@@ -1876,3 +1876,13 @@ html.agent-open .agent-launcher {
     gap: clamp(9px, 3vw, 18px);
   }
 }
+/* Compact the assistant along the project rows. */
+body:has(.site-nav [href="#folio"][aria-current]) .agent-launcher:not(:hover):not(:focus-visible) :is(.agent-text,.agent-kbd) {display:none}
+body:has(.site-nav [href="#folio"][aria-current]) .agent-launcher:not(:hover):not(:focus-visible) {padding:12px;width:46px;height:46px;justify-content:center}
+.measurements {display:grid;gap:10px;max-width:600px;margin-top:20px}
+.measurements div {display:grid;align-items:center;grid-template-columns:5em 1fr 6em;gap:10px;font:500 13px var(--display)}
+.measurements meter {appearance:none;width:100%;height:10px;border:none;background:#23334a;border-radius:8px}
+.measurements meter::-webkit-meter-bar {background:#23334a;border:none}
+.measurements meter::-webkit-meter-optimum-value {background:var(--accent);border-radius:6px}
+.measurements meter::-moz-meter-bar {background:var(--accent);border-radius:6px}
+@media(min-width:721px){.choices button+button:before{content:'→';margin-right:12px}}

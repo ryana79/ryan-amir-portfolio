@@ -512,6 +512,25 @@ document.querySelectorAll('[data-lab]').forEach(trigger => {
         };
         choices.append(button);
       });
+      const series = {
+        'platform-control-room': [1954,3014,1990,2032,1977].map((v,i)=>['Run '+(i+1),v]),
+        inferenceops: [['NYC taxi',14.58],['Robot',9.09]]
+      }[trigger.dataset.lab];
+      if (series) {
+        const bars = document.createElement('div');
+        bars.className = 'measurements';
+        const max = Math.max(...series.map(([,time])=>time));
+        for (const [name,time] of series) {
+          const line = document.createElement('div');
+          const bar = document.createElement('meter');
+          bar.max = max;
+          bar.value = time;
+          bar.setAttribute('aria-label',name+' in milliseconds');
+          line.append(name,bar,time+' ms');
+          bars.append(line);
+        }
+        panel.append(bars);
+      }
       choices.firstChild.click();
       if (document.activeElement === trigger || document.activeElement === document.body) {
         choices.firstChild.focus({preventScroll:true});

@@ -2,6 +2,12 @@
 
 Personal site for Ryan Amir, DevOps Engineer at Davidson Kempner. Live at [ryanamir.online](https://ryanamir.online/).
 
+## Project walkthroughs
+
+The [recovery study](projects/platform-control-room/), [inference comparison](projects/inferenceops/) and [cost review](projects/cloudpulse/) pair static case studies with small JSON previews. The homepage requests a preview only after activation. Keep the measurements in each case study and its steps file consistent.
+
+Run the [browser checks](.github/workflows/portfolio.yml) to exercise keyboard navigation, filter restoration, unavailable previews, mobile widths and a mocked contact submission. Production uses Vercel. The Netlify configuration and functions remain available for compatibility.
+
 ## Stack
 
 - Static HTML / CSS / vanilla JS (`index.html`, `portfolio.css`, `portfolio.js`)

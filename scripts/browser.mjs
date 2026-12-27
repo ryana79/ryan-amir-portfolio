@@ -36,6 +36,16 @@ try {
         );
         if (run === 2) {
           const path = "screenshots/" + port + "-" + width;
+          await page.screenshot({ path: path + "-intro.png" });
+          for (const img of await page.locator("img[loading=lazy]").all()) {
+            if (await img.isVisible()) await img.scrollIntoViewIfNeeded();
+          }
+          await page.evaluate(async () => {
+            await Promise.all(
+              [...document.images].map((i) => i.decode().catch(() => {})),
+            );
+            window.scrollTo(0, 0);
+          });
           await page.screenshot({ path: path + ".png", fullPage: true });
           console.log("load ms / bytes", port, width, metrics);
           if (port === 8181) {
@@ -59,6 +69,18 @@ try {
               await button.click();
               const choices = page.locator(".experiment:visible button");
               await choices.last().click();
+              if (
+                (await button.getAttribute("data-lab")) ===
+                "platform-control-room"
+              ) {
+                assert.equal(
+                  await page.locator(".experiment:visible meter").count(),
+                  5,
+                );
+                await page
+                  .locator(".experiment:visible")
+                  .screenshot({ path: path + "-recovery.png" });
+              }
               assert.equal(
                 await choices.last().getAttribute("aria-pressed"),
                 "true",
@@ -102,6 +124,16 @@ try {
               await fits();
               await page.locator("ol li").first().waitFor();
             }
+            await page.goto(base + "/lab/cloudpulse/");
+            await page.locator("#root > *").first().waitFor();
+            await page.goto(base);
+            await page.emulateMedia({ reducedMotion: "no-preference" });
+            await page.locator(".motion-toggle").click();
+            await page.locator(".hero.paused").waitFor();
+            await page.keyboard.press("/");
+            await page.locator("#agent-panel").waitFor();
+            await page.keyboard.press("Escape");
+            await page.locator("#agent-panel").waitFor({ state: "hidden" });
             assert.deepEqual(errors, []);
           }
         }
